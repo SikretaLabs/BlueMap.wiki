@@ -1,4 +1,4 @@
-## Welcome to the BlueMap wiki!
+Welcome to the BlueMap wiki!
 
 The BlueMap is an interactive tool for identifying IAM misconfigurations, information gathering, abuse of managed identities, detection of useful permissions, and much more. All are in interactive mode without ANY third-party dependencies (such as AzModule or Azure Powershell), so the tool leaves a minimum footprint on your customer's network.
 
