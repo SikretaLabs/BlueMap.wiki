@@ -8,7 +8,7 @@ BlueMap uses two diffrent interfaces:
 
 The Non-Interactive mode is used for token manipulation and user context evaluation (i.e. whoami commands), and it also refers to the auto-exploit method. Therefore no user interaction is required, and the exploitation is done behind the scenes. However, the interactive way is mainly for running different exploits. In contrast, some exploits execute automatically, while others may ask for future details about the target (i.e. which resource the exploit should run?).
 
-### List of the available commands and their context:
+### List of the available exploits:
 
 |    TYPE   | Level |    EXPLOIT    | MODE  |    
 |-----------|-------|---------------|-------|
