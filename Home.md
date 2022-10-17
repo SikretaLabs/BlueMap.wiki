@@ -22,3 +22,12 @@ Please notice that BlueMap requires Python 3.x and above.
 * Integrated Permissions and Privileges analysis aims for the detection of shadow admins and shadow permissions during the engagement
 * Minimal footprint on the network as there are no third-party dependencies of PowerShell modules (except the Automatic generation tokens feature)
 * Support data gathering capabilities in different modules via Runbook, App Service Deployments, ARM templates, Users, and more.
+
+### ToDo
+
+- Adding more support for ACR
+- Complete MITRE report generation
+- Add persistent models for Owner and Contributor stages
+- Add built-in exploits libraries/shells
+
+If you have any ideas for new functionality or updates to BlueMap. Contact [Maor Tal](mailto:maor@sikreta.com).
