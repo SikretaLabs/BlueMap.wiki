@@ -21,7 +21,7 @@ $ bluemap >>
 
 ### List subscription resources
 
-To obtain subscription resources use the command get_res as following:
+To obtain subscription resources use the command **_get_res_** as following:
 
 ```
 $ bluemap >> get_target
