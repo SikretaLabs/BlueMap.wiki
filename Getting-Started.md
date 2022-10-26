@@ -71,6 +71,7 @@ $ bluemap >>
 | iam_scan | Run both privs+perms on current user|
 | showtoken |   Display Current JWT Token stored |
 | deltoken |   Reset Current JWT Token stored |
+| exploits | List supported exploits |
 | use <exploit> |   Use specific exploit |
 | run |   Run current specific exploit (DO NOT USE AS SINGLE COMMAND) |
 | back|   Exit from chosen exploit |
