@@ -1,5 +1,5 @@
 In Azure, the assigned scope for directory objects can be at four levels (management group, subscription, resource group, and resource).
-During engagement, you might discover that the user has limited or broad permissions within a specific subscription and resources. In BlueMap, you can switch the target dynamically in a way that will support your opsec operations.
+During engagement, you may discover that the user has limited or broad permissions within a specific subscription and resources. In BlueMap, you can switch the target dynamically in a way that will support your opsec operations.
 
 In BlueMap, a target means a chosen subscription. 
 
