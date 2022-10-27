@@ -68,6 +68,8 @@ $ bluemap >>
 | get_resources / get_res |   Get subscription's resources |
 | privs |   Get Current User Privileges |
 | perms |   Get Current User Permissions |
+| autorecon | Do automated recon about current target |
+| shadowacc | Check for shadow users within target |
 | iam_scan | Run both privs+perms on current user|
 | showtoken |   Display Current JWT Token stored |
 | deltoken |   Reset Current JWT Token stored |
