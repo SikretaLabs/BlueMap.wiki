@@ -33,6 +33,8 @@ The Non-Interactive mode is used for token manipulation and user context evaluat
 | Information Gathering |   Contributor| Contributor/VMDiskExport    |   Interactive |
 | Discovery |   Contributor| Contributor/DumpWebAppPublishProfile    |   Non-Interactive|
 | Lateral Movement |   GlobalAdministrator| GlobalAdministrator/elevateAccess    |   Interactive |
+| Phising       |  None | External/DeviceCodePhising     |   Non-Interactive | 
+| Phising     |   None | External/DeviceCodePhising/Monitor   |   Non-Interactive | 
 
 ## Intrusive Actions
 
